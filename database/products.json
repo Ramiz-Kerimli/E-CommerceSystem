@@ -1,0 +1,167 @@
+[
+    {
+        "id": "9f37902384a540e095ff8f6b2401957a",
+        "name": "Laptop",
+        "description": "Powerful laptop for everyday work",
+        "price": 1500,
+        "stock": 10,
+        "category_id": "0a4a839f5c3e4485819cd4c605679bb3",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "69dea158ec65412681ed3cc157154a1d",
+        "name": "Smartphone",
+        "description": "Modern smartphone",
+        "price": 900,
+        "stock": 15,
+        "category_id": "0a4a839f5c3e4485819cd4c605679bb3",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "d7548f397cc84ad788f49bb4f09e4426",
+        "name": "Headphones",
+        "description": "Wireless headphones",
+        "price": 120,
+        "stock": 25,
+        "category_id": "0a4a839f5c3e4485819cd4c605679bb3",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "2c235f1d82194133b97d839561b678b3",
+        "name": "T-Shirt",
+        "description": "Comfortable cotton T-shirt",
+        "price": 25,
+        "stock": 40,
+        "category_id": "ddeded941ee8402db200ee319cc52321",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "f95b0a99cb4148e89b71bc1b6d405670",
+        "name": "Jeans",
+        "description": "Classic blue jeans",
+        "price": 60,
+        "stock": 20,
+        "category_id": "ddeded941ee8402db200ee319cc52321",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "3de52f6738eb43ab9af27d8b87a835b0",
+        "name": "Jacket",
+        "description": "Warm everyday jacket",
+        "price": 110,
+        "stock": 12,
+        "category_id": "ddeded941ee8402db200ee319cc52321",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "0a216ccf37264d7e8dc26ae19345f2f6",
+        "name": "Python Basics",
+        "description": "Introduction to Python programming",
+        "price": 30,
+        "stock": 35,
+        "category_id": "29b86b54fdf64185bb9ac65692407647",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "27faf3629e1349dfa9447ea90a2a67f9",
+        "name": "OOP Guide",
+        "description": "Object oriented programming guide",
+        "price": 40,
+        "stock": 20,
+        "category_id": "29b86b54fdf64185bb9ac65692407647",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "fa5dbbd31d8f4dd891ebab8b733835d8",
+        "name": "Science Book",
+        "description": "Educational science book",
+        "price": 22,
+        "stock": 18,
+        "category_id": "29b86b54fdf64185bb9ac65692407647",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "2f020c4aacea4a53bbc7c308fe5a70cf",
+        "name": "Coffee Maker",
+        "description": "Home coffee maker",
+        "price": 85,
+        "stock": 10,
+        "category_id": "f6bb57a617f547eb8f3aed8221a74a47",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "3ab6a026b9c742958ddc3992d9eede77",
+        "name": "Blender",
+        "description": "Kitchen blender",
+        "price": 65,
+        "stock": 14,
+        "category_id": "f6bb57a617f547eb8f3aed8221a74a47",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "6df16e4ae828441ab8ce5f23877bd242",
+        "name": "Desk Lamp",
+        "description": "LED desk lamp",
+        "price": 28,
+        "stock": 30,
+        "category_id": "f6bb57a617f547eb8f3aed8221a74a47",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "04187d662932409391a8473749fc4aef",
+        "name": "Watch",
+        "description": "Classic wrist watch",
+        "price": 75,
+        "stock": 16,
+        "category_id": "eb5c68e0013d40ff9fdac4bbb99e2faf",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "46eb57c0ef02404885b92b85dedaf8a8",
+        "name": "Backpack",
+        "description": "Everyday travel backpack",
+        "price": 50,
+        "stock": 22,
+        "category_id": "eb5c68e0013d40ff9fdac4bbb99e2faf",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T13:32:41"
+    },
+    {
+        "id": "3692d9b942994db291f54db830361df5",
+        "name": "Sunglasses",
+        "description": "Modern sunglasses",
+        "price": 35,
+        "stock": 26,
+        "category_id": "eb5c68e0013d40ff9fdac4bbb99e2faf",
+        "is_active": true,
+        "created_at": "2026-12-17T13:32:41",
+        "updated_at": "2026-12-17T18:23:48"
+    }
+]

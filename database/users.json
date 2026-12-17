@@ -1,0 +1,31 @@
+[
+    {
+        "id": "73fef49f0286479a96d13e6e772db762",
+        "name": "Ramiz",
+        "surname": "Kerimli",
+        "email": "ramizkerimli@gmail.com",
+        "password": "fac6d4c6be9fd0a7535d73719af5766d$4c475ee2c8bacd2c7c0dcf709e09fd0b0b1d67457080c6cb284ac851c04737b6",
+        "role": "admin",
+        "created_at": "2026-12-17T13:34:43",
+        "is_blocked": false
+    },
+    {
+        "id": "12b31666426e4ba0ad0528d300bda2a4",
+        "name": "ramiz",
+        "surname": "kerimli",
+        "email": "ramizkerimli2011@gmail.com",
+        "password": "84300b70fb62038ae1c0e166f5a7aeee$4d8e18bfbb32c4635cd738ab965f61db1711db914b6e5edcfcd708d0a6a4846a",
+        "role": "customer",
+        "created_at": "2026-12-17T13:39:12"
+    },
+    {
+        "id": "6e4b04832b3c4bf38aab7a1291d8f6ac",
+        "name": "Ramiz",
+        "surname": "Kerimli",
+        "email": "ramiz.kerimli@gmail.com",
+        "password": "36030ebbc02dd57046b4266f2e6555ec$e50abf0ccc5e7be9a65c615b17cdfdf6a47b2516ab065bd5205b3a850c9052c8",
+        "role": "customer",
+        "created_at": "2026-12-17T16:58:38",
+        "is_blocked": false
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "id": "188454829e84458eb08037139e46d62d",
+        "customer_id": "6e4b04832b3c4bf38aab7a1291d8f6ac",
+        "items": [
+            {
+                "id": "f5c1d9bab5b745c09b7207700de6b530",
+                "product_id": "3692d9b942994db291f54db830361df5",
+                "product_name": "Sunglasses",
+                "unit_price": 35,
+                "quantity": 2,
+                "total": 70
+            }
+        ],
+        "shipping_address": "Baku ,20yanvar",
+        "total": 70,
+        "status": "Pending",
+        "created_at": "2026-12-17T18:23:48"
+    }
+]

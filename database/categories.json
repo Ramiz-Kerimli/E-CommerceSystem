@@ -1,0 +1,32 @@
+[
+    {
+        "id": "0a4a839f5c3e4485819cd4c605679bb3",
+        "name": "Electronics",
+        "description": "Electronic devices and gadgets",
+        "is_active": true
+    },
+    {
+        "id": "ddeded941ee8402db200ee319cc52321",
+        "name": "Clothing",
+        "description": "Clothes and fashion",
+        "is_active": true
+    },
+    {
+        "id": "29b86b54fdf64185bb9ac65692407647",
+        "name": "Books",
+        "description": "Books and educational materials",
+        "is_active": true
+    },
+    {
+        "id": "f6bb57a617f547eb8f3aed8221a74a47",
+        "name": "Home & Kitchen",
+        "description": "Home and kitchen products",
+        "is_active": true
+    },
+    {
+        "id": "eb5c68e0013d40ff9fdac4bbb99e2faf",
+        "name": "Accessories",
+        "description": "Various accessories",
+        "is_active": true
+    }
+]

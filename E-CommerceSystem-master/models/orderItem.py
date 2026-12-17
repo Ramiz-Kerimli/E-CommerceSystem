@@ -1,13 +1,6 @@
 
 class OrderItem:
-    def __init__(
-        self,
-        id,
-        product_id,
-        product_name,
-        unit_price,
-        quantity
-    ):
+    def __init__(self,id,product_id,product_name,unit_price,quantity):
         if not isinstance(quantity, int) or isinstance(quantity, bool) or quantity <= 0:
             raise ValueError("Quantity must be a positive integer.")
 

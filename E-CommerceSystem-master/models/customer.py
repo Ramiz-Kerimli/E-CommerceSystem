@@ -1,15 +1,9 @@
-
 from models.user import User
-
 
 class Customer(User):
 
-    def __init__(
-        self, id, name, surname, email, password, role, createdAt, cart=None
-    ):
-        super().__init__(
-            id, name, surname, email, password, role, createdAt
-        )
+    def __init__(self, id, name, surname, email, password, role, createdAt, cart=None):
+        super().__init__(id, name, surname, email, password, role, createdAt)
         self.cart = cart
 
     def view_products(self, product_service):

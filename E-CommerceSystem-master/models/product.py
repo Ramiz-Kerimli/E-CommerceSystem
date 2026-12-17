@@ -3,18 +3,7 @@ from datetime import datetime
 
 
 class Product:
-    def __init__(
-        self,
-        id,
-        name,
-        description,
-        price,
-        stock,
-        category_id,
-        is_active=True,
-        created_at=None,
-        updated_at=None
-    ):
+    def __init__(self,id,name,description,price,stock,category_id,is_active=True,created_at=None,updated_at=None):
         if not name or len(name.strip()) < 3:
             raise ValueError("Product name must be at least 3 characters.")
 

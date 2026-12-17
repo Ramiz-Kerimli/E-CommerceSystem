@@ -3,15 +3,7 @@ from datetime import datetime
 
 
 class Order:
-    def __init__(
-        self,
-        id,
-        customer_id,
-        items,
-        shipping_address,
-        status="Pending",
-        created_at=None
-    ):
+    def __init__(self,id,customer_id, items, shipping_address, status="Pending",created_at=None):
         if not items:
             raise ValueError("Order must contain at least one item.")
 
